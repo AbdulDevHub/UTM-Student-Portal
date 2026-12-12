@@ -1,30 +1,26 @@
-<div align="center">
+# 🎓 UTM Student Portal: Every UofT Mississauga Link, Tool & Deadline in One Search
 
-<a href="https://utmstudentportal.netlify.app/"><img src="images/icons/logo.svg" width="88" alt="UTM Student Portal logo"></a>
+[<img src="images/screenshots/desktop-light.webp" alt="UTM Student Portal home page: search bar, Fall 2026 term tracker showing week 8 of 13, pinned links and portal tools" width="100%">](https://utmstudentportal.netlify.app/)
 
-# UTM Student Portal: Every UofT Mississauga Link, Tool & Deadline in One Search
+[![Live Site](https://img.shields.io/badge/live-site-2ea44f?style=for-the-badge)](https://utmstudentportal.netlify.app/)
+[![CI](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/UTM-Student-Portal/ci.yml?label=ci&style=for-the-badge)](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/ci.yml)
+[![Link Check](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/UTM-Student-Portal/link-check.yml?label=link%20check&style=for-the-badge)](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/link-check.yml)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-94%E2%80%9399%20%C2%B7%20100%20%C2%B7%20100%20%C2%B7%20100-0E9A83?style=for-the-badge)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
-**A free, fast, installable portal for University of Toronto Mississauga (UTM) students.** ACORN, Quercus, the exam schedule, the timetable builder, a UofT GPA calculator and 75+ more UTM resources, with a live term tracker and Mississauga weather.
+---
 
-[![Live site](https://img.shields.io/badge/live-utmstudentportal.netlify.app-16233F?style=for-the-badge&logo=netlify&logoColor=white)](https://utmstudentportal.netlify.app/)
-
-[![CI](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/ci.yml/badge.svg)](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/ci.yml)
-[![Weekly link check](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/link-check.yml/badge.svg)](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/link-check.yml)
-![Lighthouse](https://img.shields.io/badge/Lighthouse-94%E2%80%9399%20%C2%B7%20100%20%C2%B7%20100%20%C2%B7%20100-0E9A83)
-![No dependencies](https://img.shields.io/badge/dependencies-0-2E6BE6)
-[![License: MIT](https://img.shields.io/badge/license-MIT-7A3AA8)](LICENSE)
-
-<a href="https://utmstudentportal.netlify.app/"><img src="images/screenshots/desktop-light.webp" alt="UTM Student Portal home page: search bar, Fall 2026 term tracker showing week 8 of 13, pinned links and portal tools" width="900"></a>
-
-</div>
-
-## Why it exists
+## 🧭 Project Overview
 
 UTM students juggle a dozen UofT systems: ACORN for enrolment, Quercus for courses, the exam schedule, Degree Explorer, the library, CLNx, UTORMFA, the shuttle… and the links are scattered across several university websites. This portal puts every one of them a keystroke away and adds the things students check every day: what week of term it is, what deadline is next, the weather on campus, and what GPA they're on track for.
 
 > Not an official University of Toronto website. Built by a UTM student, for UTM students.
 
-## Features
+**Contents** | <a href="#-features"><kbd>✨ Features</kbd></a> <a href="#-screenshots"><kbd>📸 Screenshots</kbd></a> <a href="#-adding-or-fixing-a-link"><kbd>🔗 Add a Link</kbd></a> <a href="#-development"><kbd>🚀 Development</kbd></a> <a href="#-project-structure"><kbd>📁 Structure</kbd></a>
+
+---
+
+## ✨ Features
 
 | | |
 |---|---|
@@ -39,8 +35,9 @@ UTM students juggle a dozen UofT systems: ACORN for enrolment, Quercus for cours
 | **Installable and offline** | A PWA with a service worker: add it to your home screen and the main pages still load without a connection. |
 | **Dark mode** | Follows your system setting, or toggle it yourself. |
 
-<details>
-<summary><b>More screenshots</b></summary>
+---
+
+## 📸 Screenshots
 
 | Dark mode | Ctrl+K search |
 |---|---|
@@ -50,19 +47,19 @@ UTM students juggle a dozen UofT systems: ACORN for enrolment, Quercus for cours
 |---|---|
 | <img src="images/screenshots/gpa-calculator.webp" alt="UofT GPA calculator page"> | <img src="images/screenshots/mobile.webp" alt="Portal on a phone" width="260"> |
 
-</details>
+---
 
-## Built with
+## 🔗 Adding or Fixing a Link
 
-Plain **HTML, CSS and JavaScript (ES modules)**, with no framework, no bundler and zero npm dependencies. Netlify serves the repo as-is.
+1. Edit [`js/data/links.js`](js/data/links.js). Each link is one line: `name`, `url`, a short `desc`, and `aliases` people might type.
+2. Run `npm run build`, then `npm run check`.
+3. Open a pull request.
 
-- **Data-driven:** every link lives in [`js/data/links.js`](js/data/links.js) and term dates in [`js/data/dates.js`](js/data/dates.js).
-- **Tiny build script:** [`scripts/build.mjs`](scripts/build.mjs) stamps the shared header/footer into each page, renders the link directory as static HTML (crawlable and fast), generates the FAQ and its `FAQPage` structured data, the sitemap, and the service worker cache list.
-- **Tested:** unit tests for the search ranking, the GPA maths, the term calendar and the calculator parser (`node --test`).
-- **Self-maintaining:** a weekly GitHub Action checks all 75+ external links and opens an issue when one breaks. Lighthouse runs on every push.
-- **SEO:** unique titles, descriptions and canonicals; Open Graph/Twitter cards; `WebSite`, `WebApplication`, `FAQPage` and `BreadcrumbList` JSON-LD; a sitemap; clean URLs with 301s from the old ones.
+Not a coder? [Suggest a link](https://github.com/AbdulDevHub/UTM-Student-Portal/issues/new?template=suggest-link.yml) or [submit your project](https://github.com/AbdulDevHub/UTM-Student-Portal/issues/new?template=project-submission.yml) using the issue forms.
 
-## Run it locally
+---
+
+## 🚀 Development
 
 ```bash
 git clone https://github.com/AbdulDevHub/UTM-Student-Portal.git
@@ -76,15 +73,20 @@ npm run serve        # http://localhost:4173 (Node 20+, nothing to install)
 | `npm run check` | Verify the build is up to date and run the unit tests (what CI runs) |
 | `npm run links` | Check every external link is still alive |
 
-## Add or fix a link
+### Tech Stack
 
-1. Edit [`js/data/links.js`](js/data/links.js). Each link is one line: `name`, `url`, a short `desc`, and `aliases` people might type.
-2. Run `npm run build`, then `npm run check`.
-3. Open a pull request.
+Plain **HTML, CSS and JavaScript (ES modules)**, with no framework, no bundler and zero npm dependencies. Netlify serves the repo as-is.
 
-Not a coder? [Suggest a link](https://github.com/AbdulDevHub/UTM-Student-Portal/issues/new?template=suggest-link.yml) or [submit your project](https://github.com/AbdulDevHub/UTM-Student-Portal/issues/new?template=project-submission.yml) using the issue forms.
+- **Data-driven:** every link lives in [`js/data/links.js`](js/data/links.js) and term dates in [`js/data/dates.js`](js/data/dates.js).
+- **Tiny build script:** [`scripts/build.mjs`](scripts/build.mjs) stamps the shared header/footer into each page, renders the link directory as static HTML (crawlable and fast), generates the FAQ and its `FAQPage` structured data, the sitemap, and the service worker cache list.
+- **Tested:** unit tests for the search ranking, the GPA maths, the term calendar and the calculator parser (`node --test`).
+- **Self-maintaining:** a weekly GitHub Action checks all 75+ external links and opens an issue when one breaks. Lighthouse runs on every push.
+- **SEO:** unique titles, descriptions and canonicals; Open Graph/Twitter cards; `WebSite`, `WebApplication`, `FAQPage` and `BreadcrumbList` JSON-LD; a sitemap; clean URLs with 301s from the old ones.
+- **AI tooling:** Claude Code.
 
-## Project structure
+---
+
+## 📁 Project Structure
 
 ```
 ├── index.html              Home: search, term tracker, pins, link directory, FAQ
@@ -103,10 +105,14 @@ Not a coder? [Suggest a link](https://github.com/AbdulDevHub/UTM-Student-Portal/
 └── sw.js                   Service worker (offline + install)
 ```
 
-## Contributing
+---
+
+## 🤝 Contributing
 
 Issues and pull requests are welcome, especially new links, fixed links and accessibility improvements. Please run `npm run check` before opening a PR.
 
-## License
+---
+
+## 📄 License
 
 [MIT](LICENSE) © Abdul Hadi Khan. University of Toronto names and links belong to their owners; this project is independent and unofficial.
