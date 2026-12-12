@@ -1,12 +1,12 @@
 # 🎓 UTM Student Portal: Every UofT Mississauga Link, Tool & Deadline in One Search
 
-[<img src="images/screenshots/desktop-light.webp" alt="UTM Student Portal home page: search bar, Fall 2026 term tracker showing week 8 of 13, pinned links and portal tools" width="100%">](https://utmstudentportal.netlify.app/)
+[<img src=".github/readme-header.webp" alt="UTM Student Portal home page: search bar, Fall 2026 term tracker showing week 8 of 13, pinned links and portal tools" width="100%">](https://utmstudentportal.netlify.app/)
 
-[![Live Site](https://img.shields.io/badge/live-site-2ea44f?style=for-the-badge)](https://utmstudentportal.netlify.app/)
-[![CI](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/UTM-Student-Portal/ci.yml?label=ci&style=for-the-badge)](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/ci.yml)
-[![Link Check](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/UTM-Student-Portal/link-check.yml?label=link%20check&style=for-the-badge)](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/link-check.yml)
-![Lighthouse](https://img.shields.io/badge/Lighthouse-94%E2%80%9399%20%C2%B7%20100%20%C2%B7%20100%20%C2%B7%20100-0E9A83?style=for-the-badge)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/live-site.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuGlobe"><img src="https://shieldcn.dev/badge/live-site.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuGlobe" alt="Live Site"></picture>](https://utmstudentportal.netlify.app/)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/AbdulDevHub/UTM-Student-Portal/ci.svg?workflow=ci.yml&amp;label=CI&amp;variant=secondary&amp;split=true&amp;mode=dark&amp;logo=githubactions"><img src="https://shieldcn.dev/github/AbdulDevHub/UTM-Student-Portal/ci.svg?workflow=ci.yml&amp;label=CI&amp;variant=secondary&amp;split=true&amp;mode=light&amp;logo=githubactions" alt="CI"></picture>](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/ci.yml)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/AbdulDevHub/UTM-Student-Portal/ci.svg?workflow=link-check.yml&amp;label=links&amp;variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuLink"><img src="https://shieldcn.dev/github/AbdulDevHub/UTM-Student-Portal/ci.svg?workflow=link-check.yml&amp;label=links&amp;variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuLink" alt="Link Check"></picture>](https://github.com/AbdulDevHub/UTM-Student-Portal/actions/workflows/link-check.yml)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/lighthouse-94%E2%80%93100.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=lighthouse"><img src="https://shieldcn.dev/badge/lighthouse-94%E2%80%93100.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=lighthouse" alt="Lighthouse"></picture>
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/license-MIT.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuScale"><img src="https://shieldcn.dev/badge/license-MIT.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuScale" alt="License: MIT"></picture>](LICENSE)
 
 ---
 
